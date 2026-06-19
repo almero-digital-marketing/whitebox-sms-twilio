@@ -1,10 +1,10 @@
-# whitebox-sms-twilio
+# whitebox-pro-sms-twilio
 
-[Twilio](https://www.twilio.com/) provider for `whitebox-server-plugin-sms`. Lives in its own repo; the SMS plugin stays provider-agnostic and composes this in like any other integration. Raw REST (no SDK): send via the Messages API, inbound + status parsed from Twilio's form posts, `X-Twilio-Signature` verified.
+[Twilio](https://www.twilio.com/) provider for `whitebox-pro-server-plugin-sms`. Lives in its own repo; the SMS plugin stays provider-agnostic and composes this in like any other integration. Raw REST (no SDK): send via the Messages API, inbound + status parsed from Twilio's form posts, `X-Twilio-Signature` verified.
 
 ```js
-import { sms } from 'whitebox-server-plugin-sms'
-import { twilio } from 'whitebox-sms-twilio'
+import { sms } from 'whitebox-pro-server-plugin-sms'
+import { twilio } from 'whitebox-pro-sms-twilio'
 
 sms({
   provider: twilio({

@@ -1,7 +1,7 @@
 {
-  "name": "whitebox-sms-twilio",
+  "name": "whitebox-pro-sms-twilio",
   "version": "0.1.0",
-  "description": "Twilio provider for whitebox-server-plugin-sms — send (Messages API), inbound + delivery-status webhooks, X-Twilio-Signature verification. No SDK (raw REST).",
+  "description": "Twilio provider for whitebox-pro-server-plugin-sms — send (Messages API), inbound + delivery-status webhooks, X-Twilio-Signature verification. No SDK (raw REST).",
   "license": "UNLICENSED",
   "type": "module",
   "main": "src/index.js",
@@ -12,7 +12,7 @@
     "test": "vitest run"
   },
   "peerDependencies": {
-    "whitebox-server-plugin-sms": "^0.1.0"
+    "whitebox-pro-server-plugin-sms": "^0.1.0"
   },
   "devDependencies": {
     "vitest": "^2.1.9"

@@ -1,6 +1,6 @@
 import crypto from 'crypto'
 
-// Twilio provider for whitebox-server-plugin-sms. Raw REST (no SDK): send via the
+// Twilio provider for whitebox-pro-server-plugin-sms. Raw REST (no SDK): send via the
 // Messages API, inbound + status webhooks parsed from form bodies, X-Twilio-
 // Signature verification. Compose: sms({ provider: twilio({ … }) }).
 
